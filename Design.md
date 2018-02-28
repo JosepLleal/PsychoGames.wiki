@@ -4,11 +4,11 @@
 
 # Controls 
 
-Players : 2
-Control : 8-way joystick
-Buttons : 4
+Players : 2__
+Control : 8-way joystick__
+Buttons : 4__
 
-![Controls](https://r.mprd.se/MAME/cpanel/rtypeu.png)
+![](https://r.mprd.se/MAME/cpanel/rtypeu.png)
 
 
 # Gameplay
