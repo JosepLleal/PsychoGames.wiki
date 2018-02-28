@@ -11,8 +11,7 @@ Irem M-72 & M-81 system hardware:
 - Sound CPU : Zilog Z80 (@ 3.579545 Mhz)
 - Sound Chips : Yamaha YM2151 (@ 3.579545 Mhz), DAC
 - Video Resolution: 384 x 256 pixels 
-- Control : 8-way joystick
-- Buttons : 4
+
 
                 			  	
 ## History of the Game
