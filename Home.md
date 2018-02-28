@@ -3,7 +3,7 @@
 ## X-Multiply
 Microscopic aliens invade a colony planet in the year 2249, infesting humans with themselves. To combat the alien queen which is currently residing in a human female, a group of scientists construct the X-002, a microscopic fighter ship.
 
-![alt text](https://archive.org/serve/arcade_xmultipl/xmultipl_screenshot.png "x-multiply photo")
+![alt text](https://archive.org/serve/arcade_xmultipl/xmultipl_screenshot.png "X-Multiply screenshot")
 
 
 ### Team Photo
