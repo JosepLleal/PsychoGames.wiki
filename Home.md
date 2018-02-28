@@ -5,6 +5,8 @@ Microscopic aliens invade a colony planet in the year 2249, infesting humans wit
 
 - [General Analysis](https://github.com/JosepLleal/PsychoGames/wiki/General-Analysis)
 - [Design](https://github.com/JosepLleal/PsychoGames/wiki/Design)
+- [UI](https://github.com/JosepLleal/PsychoGames/wiki/UI)
+- [Audio](https://github.com/JosepLleal/PsychoGames/wiki/Audio)
 
 
 ## Team Photo
