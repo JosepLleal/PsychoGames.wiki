@@ -1,10 +1,10 @@
-# Genre
+## Genre
 X-Multiply is a side-scrolling shooter game
 
-# Similar games
+## Similar games
 R-Type
 
-# Technical Profile
+## Technical Profile
 Irem M-72 & M-81 system hardware:
 
 - Main CPU : V30 (@ 8 Mhz)
@@ -15,5 +15,5 @@ Irem M-72 & M-81 system hardware:
 - Buttons : 4
 
                 			  	
-# History of the Game
+## History of the Game
 Developed by Irem and released in 1989. Later in 1998 a pack with Image Fight and X-Multiply was released for Sega Saturn and Playstation.
