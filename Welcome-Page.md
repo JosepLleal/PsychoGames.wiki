@@ -3,6 +3,8 @@ Microscopic aliens invade a colony planet in the year 2249, infesting humans wit
 
 ![alt text](https://archive.org/serve/arcade_xmultipl/xmultipl_screenshot.png "X-Multiply screenshot")
 
+- [General Analysis](https://github.com/JosepLleal/PsychoGames/wiki/General-Analysis)
+
 
 ## Team Photo
 ![alt text](https://i.gyazo.com/236d95cb0994d9f54e56128f57ca4d8c.jpg "Team photo")
