@@ -7,7 +7,7 @@
 Players : 2 <br />
 Control : 8-way joystick <br />
 Buttons : 4 
-![](https://get.google.com/albumarchive/114699314031998806214/album/AF1QipPDgNjwj3lerYRe9a8niBoKbejy-wlveKo-cZg1/AF1QipMQovlwfb2kE_dhGbCyD9YU4r4c0fwydKG9ozly?authKey=CPzri5mqytaVNg)
+![](https://lh3.googleusercontent.com/-GUIN699hFxk/WpbEAVu7BOI/AAAAAAAAAEE/1Wr_P_-DW_slJnLVkyS0AM-LGzgpk6jFACJoC/w530-h530-n-rw/cabinet%2Bxmultiply.jpg)
 
 
 ## Gameplay
