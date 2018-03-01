@@ -1,12 +1,17 @@
 ## Genre
-X-Multiply is a side-scrolling shooter or scrolling shoot'em up game, a genre where the player controls a character (usually a spaceship), shooting to enemies and dodging all type of projectiles. This genre's golden era was between 80s and 90s with arcade consoles.
+X-Multiply is a side-scrolling shooter or scrolling shoot'em up game, a genre where the player controls a character (usually a spaceship), shooting to enemies and dodging all type of projectiles. The screen normally moves left to right but there are some side-scrolling shooter games like *Air Duel* where the screen moves upwards.
 
-In side-scrolling shooter games it is so typical to have power-ups, wich makes the game more entretainig and also easier to complete the different levels.
+In side-scrolling shooter games it is so typical to have power-ups, wich makes the game more entretainig and also easier to complete the different levels. 
+
+This genre's golden era was between 80s and 90s with arcade consoles.
  
  
 
 ## Similar games
-R-Type
+- R-Type
+- Gradius
+- Salamander
+- Dragon Breed
 
 ## Technical Profile
 Irem M-72 & M-81 system hardware:
