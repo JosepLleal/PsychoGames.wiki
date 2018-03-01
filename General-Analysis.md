@@ -28,4 +28,5 @@ Irem M-72 & M-81 system hardware:
 
                 			  	
 ## History of the Game
+![alt text](https://upload.wikimedia.org/wikipedia/en/thumb/4/44/Irem_logo_%28old%29.svg/748px-Irem_logo_%28old%29.svg.png "Irem logo")
 Developed by Irem and released in 1989. Later in 1998 a pack with Image Fight and X-Multiply was released for Sega Saturn and Playstation.
