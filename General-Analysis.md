@@ -1,6 +1,8 @@
 ## Genre
 X-Multiply is a side-scrolling shooter or scrolling shoot'em up game, a genre where the player controls a character (usually a spaceship), shooting to enemies and dodging all type of projectiles. The screen normally moves from left to right but there are some side-scrolling shooter games like [Air Duel](https://en.wikipedia.org/wiki/Air_Duel) where the screen moves upwards.
 
+![alt text](http://www.pcengine.co.uk/Images-Screenshots_L-R/R-Type1_03.gif "R-Type")
+
 In side-scrolling shooter games it is so typical to have power-ups, wich makes the game more entretainig and also easier to complete the different levels. 
 
 This genre's golden era was between 80s and 90s with arcade consoles.
