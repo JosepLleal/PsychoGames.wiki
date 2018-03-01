@@ -1,5 +1,5 @@
 ## Genre
-X-Multiply is a side-scrolling shooter game
+X-Multiply is a side-scrolling shooter or scrolling shoot'em up game.
 
 ## Similar games
 R-Type
