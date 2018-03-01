@@ -1,6 +1,5 @@
 # Psycho Games Project : X-Multiply
-<div style="text-align:center"><img src ="https://i.gyazo.com/f6d35fa426549b4e213329971c180157.png" /></div>
-
+![alt text](https://i.gyazo.com/f6d35fa426549b4e213329971c180157.png "Psycho Games Logo")
 
 *Psycho Games logo*
 # X-Multiply
