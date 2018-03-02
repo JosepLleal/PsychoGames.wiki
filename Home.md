@@ -13,6 +13,12 @@ Microscopic aliens invade a colony planet in the year 2249, infesting humans wit
 ### 3. [UI](https://github.com/JosepLleal/PsychoGames/wiki/3.-UI) 
 ### 4. [Audio](https://github.com/JosepLleal/PsychoGames/wiki/4.-Audio) 
 
+| Sections        | Description           |
+| ------------- |:-------------:|
+| [General Analysis](https://github.com/JosepLleal/PsychoGames/wiki/1.-General-Analysis)      | right-aligned |
+| [Design](https://github.com/JosepLleal/PsychoGames/wiki/2.-Design)      | centered      | 
+| [UI](https://github.com/JosepLleal/PsychoGames/wiki/3.-UI)  | are neat      |
+
 ## Team Photo
 ![alt text](https://i.gyazo.com/236d95cb0994d9f54e56128f57ca4d8c.jpg "Team photo")
 *Josep Lleal, Marc Garcia, Victor Chen and Joan Barduena*
