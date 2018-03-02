@@ -6,6 +6,7 @@
 Microscopic aliens invade a colony planet in the year 2249, infesting humans with themselves. To combat the alien queen which is currently residing in a human female, a group of scientists construct the X-002, a microscopic fighter ship.
 
 ![alt text](https://archive.org/serve/arcade_xmultipl/xmultipl_screenshot.png "X-Multiply screenshot")
+INDEX OF SECTIONS:
 
 ### 1. [General Analysis](https://github.com/JosepLleal/PsychoGames/wiki/1.-General-Analysis)
 ### 2. [Design](https://github.com/JosepLleal/PsychoGames/wiki/2.-Design)
