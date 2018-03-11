@@ -37,6 +37,12 @@ Víctor Chen
 Joan Barduena
    - Role: Art/Design
    - [Joan's GitHub Link](https://github.com/JoanBarduena)
-   
+
+## References
+https://en.wikipedia.org/wiki/XMultiply
+
+http://rtype.wikia.com/wiki/X-Multiply
+
+https://hg101.kontek.net/xmultiply/xmultiply.htm
 
 
