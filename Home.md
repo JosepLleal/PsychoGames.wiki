@@ -45,4 +45,6 @@ http://rtype.wikia.com/wiki/X-Multiply
 
 https://hg101.kontek.net/xmultiply/xmultiply.htm
 
+https://www.arcade-museum.com/game_detail.php?game_id=10495
+
 
