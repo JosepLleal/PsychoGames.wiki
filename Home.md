@@ -47,4 +47,9 @@ https://hg101.kontek.net/xmultiply/xmultiply.htm
 
 https://www.arcade-museum.com/game_detail.php?game_id=10495
 
+http://insomnia.ac/reviews/ac/xmultiply/review.php
+
+http://www.users.globalnet.co.uk/~bevhome/imf-xmultrev.htm
+
+https://archive.org/details/arcade_xmultipl
 
